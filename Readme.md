@@ -1,1 +1,2 @@
-Ola esse projeto ensina a usar o git
+Ola esse projeto ensina a usar o git.
+Isso uma alteração
